@@ -1,4 +1,4 @@
-document.getElementById('app').innerHTML = `
+const pageHtml = `
 <!DOCTYPE html>
 <html lang="en">
 <head>
