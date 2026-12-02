@@ -1,1 +1,27 @@
-
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Darius Deedea Tour Guide</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>body{margin:0;font-family:Arial,sans-serif}</style>
+</head>
+<body>
+<div id="app">Loading...</div>
+<script src="app.js"></script>
+<script>
+document.addEventListener('contextmenu', e => e.preventDefault());
+document.addEventListener('keydown', function(e){
+  if(
+    (e.ctrlKey && e.key.toLowerCase() === 'u') ||
+    (e.ctrlKey && e.shiftKey && ['i','j','c'].includes(e.key.toLowerCase())) ||
+    (e.key === 'F12')
+  ){
+    e.preventDefault();
+    alert('View Source is disabled');
+    return false;
+  }
+});
+</script>
+</body>
+</html>
