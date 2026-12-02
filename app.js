@@ -1,6 +1,5 @@
 document.getElementById('app').innerHTML = `
-PASTE YOUR OLD WEBSITE CODE HERE
-`;<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -3900,3 +3899,4 @@ PASTE YOUR OLD WEBSITE CODE HERE
   </script>
 </body>
 </html>
+`;
