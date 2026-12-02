@@ -3900,3 +3900,6 @@ const pageHtml = `
 </body>
 </html>
 `;
+document.open();
+document.write(pageHtml);
+document.close();
